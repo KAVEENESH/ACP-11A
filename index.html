@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>maths</title>
+    <style>
+        *{
+            background-color: rgb(0, 0, 0);
+            font-family:cursive;
+            color: antiquewhite;
+        }
+        *::first-letter{text-transform: capitalize;
+        color: rgb(255, 255, 255);}
+        button{
+            background-color: tomato;
+            color: black;
+            border-radius: 6px;
+            cursor:cell;
+        }
+        button:hover{
+            transform: scale(1.1);
+        }
+        h1:hover{
+            transform: scale(1.01);
+            cursor:cell;
+        }
+        p:hover{
+            transform: scale(1.01);
+            cursor:cell;
+        }
+    </style>
+</head>
+<body>
+    <h1>math</h1>
+    <pre><p>ascending order & 
+            descending order</p></pre>
+    <button onclick="guu()">ascending</button>
+    <button onclick="duu()">descending</button>
+    <p id="fonn"></p>
+    <p id="lol"></p>
+    <script>
+        var points = [10, 20, 30, 40, 50, 60, 70, 80, 90];
+        document.getElementById("fonn").innerHTML = points;
+        function guu() {
+            points.sort(function (a, b) { return a - b });
+            document.getElementById("fonn").innerHTML = points;
+        }
+        function duu() {
+            points.sort(function (a, b) { return b - a });
+            document.getElementById("fonn").innerHTML = points;
+        }
+        function myFunction(points){
+            return points * 10;
+        }
+        var newarray= points.map(myFunction);
+        document.getElementById("lol").innerHTML=newarray;
+    </script>
+    <button id="e">break computer</button>
+    <p id="l"></p>
+    <script>
+        document.getElementById("e").onclick=function(){
+            var x=0
+            var y=1
+            var a=eval("y/x")+"<br>";
+            var b=eval("x+y")+"<br>";
+            var c=eval("400+426435")+"<br>";
+            var res=a+b+c;
+            document.getElementById("l").innerHTML=res;
+        }
+    </script>
+</body>
+</html>
